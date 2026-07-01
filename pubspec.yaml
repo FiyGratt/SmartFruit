@@ -1,0 +1,49 @@
+name: smartfruit_fyp
+description: "SmartFruit FYP - Tomato maturity and quality assessment app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Backend
+  supabase_flutter: ^2.15.0
+
+  # Image capture and processing
+  image_picker: ^1.2.2
+  image: ^4.8.0
+
+  # Utilities
+  intl: ^0.20.3
+  share_plus: ^13.2.0
+  csv: ^6.0.0
+
+  # File/path utilities
+  path: ^1.9.1
+  path_provider: ^2.1.6
+
+  # ID generation
+  uuid: ^4.5.3
+  flutter_dotenv: ^6.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
