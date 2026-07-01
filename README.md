@@ -1,16 +1,45 @@
-# smartfruit_fyp
+SmartFruit: Tomato Quality Analyzer
 
-A new Flutter project.
+SmartFruit is a Flutter mobile application developed for preliminary tomato quality assessment using image-based analysis. The app allows users to capture or upload tomato images, analyze tomato maturity, estimate selected quality indicators, and store assessment records digitally using Supabase.
 
-## Getting Started
+Overview
 
-This project is a starting point for a Flutter application.
+SmartFruit helps users perform a simple tomato quality assessment through a mobile application. Instead of relying only on manual visual inspection, the app uses image-based analysis to support tomato maturity classification and quality estimation.
 
-A few resources to get you started if this is your first Flutter project:
+The system is designed for educational, prototype, and research purposes. It is not intended to replace laboratory-based postharvest quality testing.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Features
+Capture tomato image using phone camera
+Upload tomato image from gallery
+Analyze tomato maturity stage
+Extract RGB-based image features
+Estimate selected quality indicators
+Store analysis records in Supabase
+Upload tomato images to Supabase Storage
+View previous analysis history
+Export analysis records
+Simple and user-friendly mobile interface
+Quality Indicators
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The app focuses on preliminary tomato quality assessment based on image-related features.
+
+The selected indicators include:
+
+Tomato maturity stage
+RGB color features
+Lycopene estimation
+Carotenoids estimation
+Firmness estimation
+
+These values are estimates and may be affected by lighting, camera quality, background, and image clarity.
+
+Tech Stack
+Category	Technology
+Mobile Framework	Flutter
+Programming Language	Dart
+State Management	Riverpod
+Backend	Supabase
+Database	Supabase PostgreSQL
+Storage	Supabase Storage
+Image Source	Camera / Gallery
+Platform	Android
